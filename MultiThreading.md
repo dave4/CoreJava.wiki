@@ -26,10 +26,12 @@ MultiThreading
    To deal with parallelism 
    Thread
    ThreadPool
-		ExecutorService
+		Executor Service
 		ForkJoinPool
 		CustomThreadPool
 		
-	Required > 1CPU cores
+	Required > 1 CPU cores
 	
-	
+4. Java Memory Model
+   Out of order execution  -> Performance driven changes done by compiler or cpu
+   Field visibility -> In presence of multiple threads aka concurrency 
